@@ -42,7 +42,7 @@
     });
     grid.innerHTML = visible.map(g => {
       const fav = favorites.includes(g[0]);
-      return '<article class="game-card"><div class="game-art" style="--art1:'+g[4]+';--art2:'+g[5]+';--glow:'+g[4]+'"><span>'+g[3]+'</span></div><div class="game-card-body"><div class="game-card-top"><h3>'+safe(g[1])+'</h3><button class="favorite-btn '+(fav?'selected':'')+'" data-favorite="'+g[0]+'" aria-label="'+(fav?'Remove from':'Add to')+' favorites" aria-pressed="'+fav+'">'+(fav?'♥':'♡')+'</button></div><div class="game-card-meta"><span class="game-category">'+safe(g[2])+'</span><span class="game-status">IN DEVELOPMENT</span></div><button class="play-soon" type="button" disabled>Coming soon</button></div></article>';
+      return '<article class="game-card"><div class="game-art" style="--art1:'+g[4]+';--art2:'+g[5]+';--glow:'+g[4]+'"><span>'+g[3]+'</span></div><div class="game-card-body"><div class="game-card-top"><h3>'+safe(g[1])+'</h3><button class="favorite-btn '+(fav?'selected':'')+'" data-favorite="'+g[0]+'" aria-label="'+(fav?'Remove from':'Add to')+' favorites" aria-pressed="'+fav+'">'+(fav?'♥':'♡')+'</button></div><div class="game-card-meta"><span class="game-category">'+safe(g[2])+'</span><span class="game-status ready">PLAYABLE</span></div><a class="play-soon play-now" href="arcade-play.html?id='+encodeURIComponent(g[0])+'">▶ Play Now</a></div></article>';
     }).join('');
     $('emptyState').hidden = visible.length > 0;
     $('favoriteCount').textContent = favorites.length;
