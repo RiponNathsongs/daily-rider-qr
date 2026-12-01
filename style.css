@@ -855,3 +855,9 @@ body:not(.light-mode) .admin-badge{
 @media(max-width:760px){
   .admin-body .rider-add-centered{grid-column:auto;width:100%;}
 }
+
+
+/* DRQR Arcade main navigation link */
+.games-link{border:1px solid rgba(155,114,255,.38);background:rgba(155,114,255,.12);color:var(--text);padding:10px 14px;border-radius:12px;text-decoration:none;cursor:pointer;font-size:13px;font-weight:750;white-space:nowrap;transition:background .18s ease,border-color .18s ease,transform .18s ease}
+.games-link:hover{border-color:rgba(155,114,255,.75);background:rgba(155,114,255,.2);transform:translateY(-1px)}
+@media(max-width:520px){.games-link{padding:9px 10px;font-size:12px}}
