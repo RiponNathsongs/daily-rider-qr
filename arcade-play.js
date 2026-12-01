@@ -21,7 +21,7 @@ const games={
 'fishing-adventure':['Fishing Adventure','Cast your line and reel in fish when the bite indicator appears.','Cast, then Reel when the signal turns green.','🎣'],
 'traffic-racer':['Traffic Racer','Change lanes and dodge traffic for as long as possible.','Left/right arrows or buttons.','🏎️'],
 'tic-tac-toe':['Tic Tac Toe','Get three marks in a row. You play X against the computer.','Tap an empty square.','⭕'],
-'chess':['Chess','Play a local two-player chess match. Select a piece, then a destination square.','Tap a piece and then its destination. Basic legal movement is enforced.','♟️'],
+'chess':['Chess Practice','Move pieces on a local two-player board and practise piece movement. This starter version does not enforce every official chess rule.','Tap a piece and then its destination square.','♟️'],
 'ludo':['Ludo','Race your token around the board. Roll a six to leave home; reach the finish first.','Roll the dice, then move your token. Single-player race challenge.','🎲'],
 '8-ball-pool':['8 Ball Pool','Aim and shoot the cue ball to pocket balls. Clear the table to win.','Aim with the left/right buttons and press Shoot.','🎱'],
 'carrom':['Carrom','Flick the striker and pocket coins.','Aim left/right, set power and shoot.','⚫'],
@@ -46,7 +46,7 @@ function circle(x,y,r,c){ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI
 function controls(keys){keys.forEach(([label,fn])=>addBtn(label,fn))}
 function keyDir(e){const k=e.key.toLowerCase();if(['arrowup','arrowdown','arrowleft','arrowright',' '].includes(k))e.preventDefault();return k}
 let keyState={};
-window.addEventListener('keydown',e=>{keyState[keyDir(e)]=true;if(!running&&e.key==='Enter')start()});
+window.addEventListener('keydown',e=>{const k=keyDir(e);keyState[k]=true;if(running&&id==='snake-evolution'){if(k==='arrowup'||k==='w')turn(0,-1);if(k==='arrowdown'||k==='s')turn(0,1);if(k==='arrowleft'||k==='a')turn(-1,0);if(k==='arrowright'||k==='d')turn(1,0)}if(running&&id==='2048-puzzle'){if(k==='arrowup'||k==='w')move2048(0,-1);if(k==='arrowdown'||k==='s')move2048(0,1);if(k==='arrowleft'||k==='a')move2048(-1,0);if(k==='arrowright'||k==='d')move2048(1,0)}if(!running&&e.key==='Enter')start()});
 window.addEventListener('keyup',e=>{keyState[keyDir(e)]=false});
 $('startBtn').onclick=start;$('restartBtn').onclick=start;$('pauseBtn').onclick=()=>{if(running){stop();$('pauseBtn').textContent='Resume';msg('Paused.')}else if(!ended){running=true;$('pauseBtn').textContent='Pause';loop()}};
 function init(){
