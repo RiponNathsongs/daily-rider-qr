@@ -64,6 +64,7 @@
     try { localStorage.setItem('drqr-arcade-favorites', JSON.stringify(favorites)); } catch (_) {}
     render();
   });
+  grid.addEventListener('click', event => { const link = event.target.closest('.play-now'); if (!link) return; const card = link.closest('.game-card'); const title = card && card.querySelector('h3'); const match = games.find(g => g[1] === (title && title.textContent)); if (match) { recent = [match[0], ...recent.filter(x => x !== match[0])].slice(0, 8); try { localStorage.setItem('drqr-arcade-recent', JSON.stringify(recent)); } catch (_) {} } });
   $('gameSearch').addEventListener('input', render);
   $('totalGames').textContent = games.length;
   render();
