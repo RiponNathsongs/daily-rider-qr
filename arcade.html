@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b16">
+  <meta name="description" content="Play free browser mini games in DRQR Arcade: action, puzzle, simulation and classic board games.">
+  <title>DRQR Arcade | Free Mini Games</title>
+  <link rel="icon" type="image/svg+xml" href="favicon-public.svg">
+  <link rel="stylesheet" href="arcade.css">
+</head>
+<body>
+  <header class="arcade-topbar">
+    <a class="arcade-brand" href="index.html"><span>DR</span>QR <b>ARCADE</b></a>
+    <nav aria-label="Main navigation">
+      <a class="nav-current" href="arcade.html">Games</a>
+      <a href="index.html">DRQR Home</a>
+      <a href="tools.html">Tools</a>
+    </nav>
+  </header>
+
+  <main class="arcade-shell">
+    <section class="arcade-hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> THE DRQR GAMING ZONE</span>
+        <h1>Play. Explore.<br><span>Beat Your Best.</span></h1>
+        <p>Quick browser games for your breaks. No account, no downloads, and no fees.</p>
+        <a class="hero-cta" href="#all-games">Explore games <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="arcade-machine"><div class="machine-screen"><span>DRQR</span><b>ARCADE</b><i>PRESS START</i></div><div class="machine-controls"><span></span><span></span><span></span></div></div>
+        <div class="float-chip chip-a">🎮</div><div class="float-chip chip-b">🏆</div><div class="float-chip chip-c">⚡</div>
+      </div>
+    </section>
+
+    <section class="arcade-stats" aria-label="Your local game activity">
+      <div><span class="stat-icon">🕹️</span><span><b id="totalGames">24</b><small>Games planned</small></span></div>
+      <div><span class="stat-icon">❤️</span><span><b id="favoriteCount">0</b><small>Your favorites</small></span></div>
+      <div><span class="stat-icon">🕘</span><span><b id="recentCount">0</b><small>Recently played</small></span></div>
+      <div><span class="stat-icon">🏅</span><span><b id="scoreCount">0</b><small>Saved records</small></span></div>
+    </section>
+
+    <section class="arcade-section" id="all-games">
+      <div class="section-heading">
+        <div><span class="eyebrow">FIND YOUR NEXT GAME</span><h2>Game Library</h2></div>
+        <label class="game-search"><span>⌕</span><input id="gameSearch" type="search" placeholder="Search games..." aria-label="Search games"></label>
+      </div>
+      <div class="filter-row" id="categoryFilters" aria-label="Filter games">
+        <button class="filter-chip active" data-category="All">All Games <span>24</span></button>
+        <button class="filter-chip" data-category="Arcade & Action">⚡ Action</button>
+        <button class="filter-chip" data-category="Brain & Puzzle">🧩 Puzzle</button>
+        <button class="filter-chip" data-category="Simulation">🌆 Simulation</button>
+        <button class="filter-chip" data-category="Classic & Board">♟️ Classic</button>
+        <button class="filter-chip" data-category="Favorites">❤️ Favorites</button>
+      </div>
+      <div class="library-note"><span>✨</span><p><b>Arcade is being built in stages.</b> The game library and local player features are ready first; each game will become playable as its own tested release.</p></div>
+      <div class="game-grid" id="gameGrid" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" hidden>No games match your search. Try another name or category.</p>
+    </section>
+  </main>
+
+  <footer class="arcade-footer"><a href="index.html">DRQR</a> Arcade <span>•</span> Made for quick breaks <span>•</span> Scores stay in this browser</footer>
+  <script src="arcade.js"></script>
+</body>
+</html>
