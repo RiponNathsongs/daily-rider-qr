@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000">
+<defs>
+ <g id="qr" fill="none" stroke="#62dcff" stroke-width="5" stroke-linecap="square">
+  <rect x="2.5" y="2.5" width="74" height="74" rx="5" opacity=".8"/>
+  <rect x="12" y="12" width="20" height="20" rx="1" fill="#62dcff" stroke="none"/>
+  <rect x="47" y="12" width="20" height="20" rx="1" fill="#62dcff" stroke="none"/>
+  <rect x="12" y="47" width="20" height="20" rx="1" fill="#62dcff" stroke="none"/>
+  <path d="M42 42h8v8h-8zM58 42h9v9h-9zM42 58h9v9h-9zM58 58h9v9h-9z" fill="#62dcff" stroke="none"/>
+ </g>
+ <g id="qr2" fill="none" stroke="#8e8cff" stroke-width="4.5">
+  <rect x="2" y="2" width="68" height="68" rx="5"/>
+  <rect x="11" y="11" width="18" height="18" fill="#8e8cff" stroke="none"/>
+  <rect x="43" y="11" width="18" height="18" fill="#8e8cff" stroke="none"/>
+  <rect x="11" y="43" width="18" height="18" fill="#8e8cff" stroke="none"/>
+  <path d="M39 39h8v8h-8zM53 39h8v8h-8zM39 53h8v8h-8zM53 53h8v8h-8z" fill="#8e8cff" stroke="none"/>
+ </g>
+</defs>
+<g opacity=".21">
+ <use href="#qr" x="75" y="120" transform="rotate(-13 115 160)"/>
+ <use href="#qr2" x="390" y="55" transform="rotate(12 425 90)"/>
+ <use href="#qr" x="810" y="155" transform="rotate(17 850 195)"/>
+ <use href="#qr2" x="1240" y="80" transform="rotate(-12 1275 115)"/>
+ <use href="#qr2" x="210" y="480" transform="rotate(9 245 515)"/>
+ <use href="#qr" x="650" y="440" transform="rotate(-16 690 480)"/>
+ <use href="#qr2" x="1080" y="500" transform="rotate(13 1115 535)"/>
+ <use href="#qr" x="40" y="800" transform="rotate(10 80 840)"/>
+ <use href="#qr2" x="460" y="820" transform="rotate(-11 495 855)"/>
+ <use href="#qr" x="900" y="760" transform="rotate(14 940 800)"/>
+ <use href="#qr2" x="1300" y="820" transform="rotate(-8 1335 855)"/>
+</g>
+<g fill="none" stroke="#55d8ff" stroke-width="1.5" opacity=".12">
+ <path d="M0 260H1440M0 700H1440M330 0V1000M1020 0V1000" stroke-dasharray="3 13"/>
+ <circle cx="720" cy="500" r="280"/><circle cx="720" cy="500" r="360" stroke-dasharray="5 16"/>
+</g>
+<g fill="#70dcff" opacity=".3"><circle cx="180" cy="350" r="3"/><circle cx="570" cy="280" r="2"/><circle cx="1180" cy="360" r="3"/><circle cx="760" cy="900" r="2"/><circle cx="1370" cy="600" r="2"/></g>
+</svg>
