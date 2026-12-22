@@ -940,3 +940,16 @@ body.admin-body.light-mode .admin-link{color:#9f2945;background:rgba(255,230,236
  .admin-welcome-mark{min-width:74px;padding:14px 9px;font-size:22px}
  .admin-welcome p{max-width:230px;font-size:12px}
 }
+
+/* Floating QR-code technology texture behind the admin workspace */
+.admin-body #dashboardView:not(.hidden)::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:url("admin-qr-bg.svg");background-position:center center;
+  background-repeat:no-repeat;background-size:cover;opacity:.62;
+}
+.admin-body #dashboardView:not(.hidden) .admin-welcome,
+.admin-body #dashboardView:not(.hidden) .panel{backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px)}
+body.admin-body.light-mode #dashboardView:not(.hidden)::before{opacity:.22;filter:saturate(.75)}
+@media(max-width:760px){
+ .admin-body #dashboardView:not(.hidden)::before{background-size:auto 100%;opacity:.42}
+}
